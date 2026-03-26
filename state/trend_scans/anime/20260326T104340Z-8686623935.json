@@ -1,0 +1,614 @@
+{
+  "domain": "anime",
+  "collected_at_iso": "2026-03-26T10:43:40Z",
+  "requested_platforms": [
+    "taobao",
+    "xhs"
+  ],
+  "trend_snapshot": {
+    "collected_at_iso": "2026-03-26T10:43:40Z",
+    "sources": {
+      "weibo": [
+        {
+          "source": "weibo",
+          "rank": 1,
+          "word": "晋江发情况说明",
+          "heat": 1140021,
+          "raw": {
+            "icon_desc_color": "#ff3852",
+            "topic_flag": 1,
+            "icon_desc": "新",
+            "note": "晋江发情况说明",
+            "realpos": 1,
+            "icon": "https://simg.s.weibo.com/moter/flags/1_0.png",
+            "small_icon_desc": "新",
+            "small_icon_desc_color": "#ff3852",
+            "word_scheme": "#晋江发情况说明#",
+            "num": 1140021,
+            "emoticon": "",
+            "label_name": "新",
+            "icon_width": 24,
+            "icon_height": 24,
+            "word": "晋江发情况说明",
+            "flag": 1,
+            "rank": 0
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 2,
+          "word": "iPhone4回收价暴涨80倍",
+          "heat": 822352,
+          "raw": {
+            "num": 822352,
+            "realpos": 2,
+            "topic_flag": 1,
+            "word_scheme": "#iPhone4回收价暴涨80倍#",
+            "emoticon": "",
+            "label_name": "",
+            "note": "iPhone4回收价暴涨80倍",
+            "word": "iPhone4回收价暴涨80倍",
+            "flag": 0,
+            "rank": 1
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 3,
+          "word": "七彩云南万千气象",
+          "heat": 635109,
+          "raw": {
+            "note": "七彩云南万千气象",
+            "realpos": 3,
+            "topic_flag": 1,
+            "word_scheme": "#七彩云南万千气象#",
+            "emoticon": "",
+            "label_name": "",
+            "num": 635109,
+            "word": "七彩云南万千气象",
+            "flag": 0,
+            "rank": 2
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 2,
+          "word": "张凌赫伊利低温鲜奶代言人",
+          "heat": 521020,
+          "raw": {
+            "is_ad": 1,
+            "icon_desc": "首发",
+            "note": "张凌赫伊利低温鲜奶代言人",
+            "icon_desc_color": "#00b7ee",
+            "icon": "https://simg.s.weibo.com/20220424_search_ads_%E9%A6%96%E5%8F%91.png",
+            "icon_width": 24,
+            "small_icon_desc_color": "#00b7ee",
+            "topic_ad": 1,
+            "emoticon": "",
+            "id": 329987,
+            "dot_icon": 1,
+            "topic_flag": 1,
+            "num": 521020,
+            "monitors": {
+              "pc": [
+                {
+                  "pc_click": "https://mm.365dmp.com/ck?idfa=__IDFA__&idfa1=__IDFA1__&imei=__IMEI__&mac=__MAC__&androidid=__ANDROIDID__&mediaid=__MEDIAID__&industryid=__INDUSTRYID__&oaid=__OAID__&oaid1=__OAID1__&developerid=__DEVELOPERID__&info=CBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%2F49HQBnIAegCAAQCIARQ%3D&landingpage=",
+                  "type": "C2S",
+                  "pc_show": "https://mm.365dmp.com/vw?idfa=__IDFA__&idfa1=__IDFA1__&imei=__IMEI__&mac=__MAC__&androidid=__ANDROIDID__&mediaid=__MEDIAID__&industryid=__INDUSTRYID__&oaid=__OAID__&oaid1=__OAID1__&developerid=__DEVELOPERID__&info=CBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%2F49HQBnIAegCAAQCIARQ%3D"
+                },
+                {
+                  "pc_click": "",
+                  "type": "C2S",
+                  "pc_show": ""
+                },
+                {
+                  "pc_click": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=https%3A%2F%2Fmm.365dmp.com%2Fck%3Fidfa%3D__IDFA__%26idfa1%3D__IDFA1__%26imei%3D__IMEI__%26mac%3D__MAC__%26androidid%3D__ANDROIDID__%26mediaid%3D__MEDIAID__%26industryid%3D__INDUSTRYID__%26oaid%3D__OAID__%26oaid1%3D__OAID1__%26developerid%3D__DEVELOPERID__%26info%3DCBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%252F49HQBnIAegCAAQCIARQ%253D%26landingpage%3D&action=click&adid=329987&search=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E4%BC%8A%E5%88%A9%E4%BD%8E%E6%B8%A9%E9%B2%9C%E5%A5%B6%E4%BB%A3%E8%A8%80%E4%BA%BA%23",
+                  "type": "C2S",
+                  "pc_show": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=https%3A%2F%2Fmm.365dmp.com%2Fvw%3Fidfa%3D__IDFA__%26idfa1%3D__IDFA1__%26imei%3D__IMEI__%26mac%3D__MAC__%26androidid%3D__ANDROIDID__%26mediaid%3D__MEDIAID__%26industryid%3D__INDUSTRYID__%26oaid%3D__OAID__%26oaid1%3D__OAID1__%26developerid%3D__DEVELOPERID__%26info%3DCBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%252F49HQBnIAegCAAQCIARQ%253D&action=show&adid=329987&search=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E4%BC%8A%E5%88%A9%E4%BD%8E%E6%B8%A9%E9%B2%9C%E5%A5%B6%E4%BB%A3%E8%A8%80%E4%BA%BA%23"
+                }
+              ],
+              "app": [
+                {
+                  "third_party_click": "https://mm.365dmp.com/ck?idfa=__IDFA__&idfa1=__IDFA1__&imei=__IMEI__&mac=__MAC__&androidid=__ANDROIDID__&mediaid=__MEDIAID__&industryid=__INDUSTRYID__&oaid=__OAID__&oaid1=__OAID1__&developerid=__DEVELOPERID__&info=CBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%2F49HQBnIAegCAAQCIARQ%3D&landingpage=",
+                  "type": "C2S",
+                  "third_party_show": "https://mm.365dmp.com/vw?idfa=__IDFA__&idfa1=__IDFA1__&imei=__IMEI__&mac=__MAC__&androidid=__ANDROIDID__&mediaid=__MEDIAID__&industryid=__INDUSTRYID__&oaid=__OAID__&oaid1=__OAID1__&developerid=__DEVELOPERID__&info=CBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%2F49HQBnIAegCAAQCIARQ%3D"
+                },
+                {
+                  "third_party_click": "",
+                  "type": "C2S",
+                  "third_party_show": ""
+                },
+                {
+                  "third_party_click": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=https%3A%2F%2Fmm.365dmp.com%2Fck%3Fidfa%3D__IDFA__%26idfa1%3D__IDFA1__%26imei%3D__IMEI__%26mac%3D__MAC__%26androidid%3D__ANDROIDID__%26mediaid%3D__MEDIAID__%26industryid%3D__INDUSTRYID__%26oaid%3D__OAID__%26oaid1%3D__OAID1__%26developerid%3D__DEVELOPERID__%26info%3DCBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%252F49HQBnIAegCAAQCIARQ%253D%26landingpage%3D&action=click&adid=329987&search=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E4%BC%8A%E5%88%A9%E4%BD%8E%E6%B8%A9%E9%B2%9C%E5%A5%B6%E4%BB%A3%E8%A8%80%E4%BA%BA%23",
+                  "type": "C2S",
+                  "third_party_show": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=https%3A%2F%2Fmm.365dmp.com%2Fvw%3Fidfa%3D__IDFA__%26idfa1%3D__IDFA1__%26imei%3D__IMEI__%26mac%3D__MAC__%26androidid%3D__ANDROIDID__%26mediaid%3D__MEDIAID__%26industryid%3D__INDUSTRYID__%26oaid%3D__OAID__%26oaid1%3D__OAID1__%26developerid%3D__DEVELOPERID__%26info%3DCBIQQRhCIgAowI49MLlOOPqkf0DbwQZKBTEwMDQxUgBaAGj%252F49HQBnIAegCAAQCIARQ%253D&action=show&adid=329987&search=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E4%BC%8A%E5%88%A9%E4%BD%8E%E6%B8%A9%E9%B2%9C%E5%A5%B6%E4%BB%A3%E8%A8%80%E4%BA%BA%23"
+                }
+              ]
+            },
+            "small_icon_desc": "商",
+            "icon_height": 24,
+            "word": "张凌赫伊利低温鲜奶代言人",
+            "icon_type": "jian",
+            "rank": 2
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 4,
+          "word": "王俊凯 演唱会",
+          "heat": 397422,
+          "raw": {
+            "note": "王俊凯 演唱会",
+            "realpos": 4,
+            "topic_flag": 0,
+            "word_scheme": "王俊凯 演唱会",
+            "emoticon": "",
+            "num": 397422,
+            "word": "王俊凯 演唱会",
+            "flag_desc": "演出",
+            "label_name": "",
+            "flag": 0,
+            "rank": 3
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 5,
+          "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+          "heat": 272900,
+          "raw": {
+            "num": 272900,
+            "realpos": 5,
+            "topic_flag": 1,
+            "word_scheme": "#伊朗伊斯兰革命卫队海军指挥官身亡#",
+            "emoticon": "",
+            "label_name": "",
+            "note": "伊朗伊斯兰革命卫队海军指挥官身亡",
+            "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+            "flag": 0,
+            "rank": 4
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 6,
+          "word": "我们一直把苹果放反了",
+          "heat": 226321,
+          "raw": {
+            "num": 226321,
+            "realpos": 6,
+            "topic_flag": 0,
+            "word_scheme": "我们一直把苹果放反了",
+            "emoticon": "",
+            "label_name": "",
+            "note": "我们一直把苹果放反了",
+            "word": "我们一直把苹果放反了",
+            "flag": 0,
+            "rank": 5
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 5,
+          "word": "今日辟谣",
+          "heat": 182111,
+          "raw": {
+            "is_ad": 1,
+            "icon_desc": "辟谣",
+            "note": "今日辟谣",
+            "icon_desc_color": "#ff9406",
+            "icon": "https://simg.s.weibo.com/imgtool/20230831_20230830_piyao_%403x.png",
+            "small_icon_desc": "",
+            "small_icon_desc_color": "",
+            "emoticon": "",
+            "id": 330123,
+            "dot_icon": 1,
+            "topic_flag": 1,
+            "num": 182111,
+            "monitors": {
+              "pc": [
+                {
+                  "monitor_name": "C2S",
+                  "pc_click": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=this_is_empty_third_party_monitor_url&action=click&adid=330123&search=%23%E4%BB%8A%E6%97%A5%E8%BE%9F%E8%B0%A3%23",
+                  "pc_show": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=this_is_empty_third_party_monitor_url&action=show&adid=330123&search=%23%E4%BB%8A%E6%97%A5%E8%BE%9F%E8%B0%A3%23",
+                  "type": "C2S"
+                }
+              ],
+              "app": [
+                {
+                  "monitor_name": "C2S",
+                  "third_party_click": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=this_is_empty_third_party_monitor_url&action=click&adid=330123&search=%23%E4%BB%8A%E6%97%A5%E8%BE%9F%E8%B0%A3%23",
+                  "third_party_show": "http://api.weibo.cn/2/h5/comonitor?mo=__OS__&log=this_is_empty_third_party_monitor_url&action=show&adid=330123&search=%23%E4%BB%8A%E6%97%A5%E8%BE%9F%E8%B0%A3%23",
+                  "type": "C2S"
+                }
+              ]
+            },
+            "icon_width": 24,
+            "icon_height": 24,
+            "word": "今日辟谣",
+            "icon_type": "kong",
+            "rank": 5
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 7,
+          "word": "心疼清融",
+          "heat": 174914,
+          "raw": {
+            "icon_desc_color": "#ff3852",
+            "topic_flag": 0,
+            "icon_desc": "新",
+            "note": "心疼清融",
+            "realpos": 7,
+            "icon": "https://simg.s.weibo.com/moter/flags/1_0.png",
+            "small_icon_desc": "新",
+            "small_icon_desc_color": "#ff3852",
+            "word_scheme": "心疼清融",
+            "num": 174914,
+            "emoticon": "",
+            "label_name": "新",
+            "icon_width": 24,
+            "icon_height": 24,
+            "word": "心疼清融",
+            "flag": 1,
+            "rank": 6
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 8,
+          "word": "早期心血管病可能反映在脸上",
+          "heat": 173909,
+          "raw": {
+            "num": 173909,
+            "realpos": 8,
+            "topic_flag": 1,
+            "word_scheme": "#早期心血管病可能反映在脸上#",
+            "emoticon": "",
+            "label_name": "",
+            "note": "早期心血管病可能反映在脸上",
+            "word": "早期心血管病可能反映在脸上",
+            "flag": 0,
+            "rank": 7
+          }
+        }
+      ],
+      "baidu": [
+        {
+          "source": "baidu",
+          "rank": 1,
+          "word": "四赴雄安 对“未来之城”再部署",
+          "heat": null,
+          "raw": {
+            "word": "四赴雄安 对“未来之城”再部署"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 2,
+          "word": "3天痛失3位院士",
+          "heat": null,
+          "raw": {
+            "word": "3天痛失3位院士"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 3,
+          "word": "中国第4个“双机场”城市来了",
+          "heat": null,
+          "raw": {
+            "word": "中国第4个“双机场”城市来了"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 4,
+          "word": "长护险谁能享受 享受多少",
+          "heat": null,
+          "raw": {
+            "word": "长护险谁能享受 享受多少"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 5,
+          "word": "iPhone 4回收价暴涨80倍",
+          "heat": null,
+          "raw": {
+            "word": "iPhone 4回收价暴涨80倍"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 6,
+          "word": "中国公民近期避免前往日本",
+          "heat": null,
+          "raw": {
+            "word": "中国公民近期避免前往日本"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 7,
+          "word": "俄乌战场惊现持枪机器人",
+          "heat": null,
+          "raw": {
+            "word": "俄乌战场惊现持枪机器人"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 8,
+          "word": "伊朗称已击中或击落202架美以军机",
+          "heat": null,
+          "raw": {
+            "word": "伊朗称已击中或击落202架美以军机"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 9,
+          "word": "正部级刘慧被开除党籍：匿名诬告他人",
+          "heat": null,
+          "raw": {
+            "word": "正部级刘慧被开除党籍：匿名诬告他人"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 10,
+          "word": "中方回应特朗普称5月中旬访华",
+          "heat": null,
+          "raw": {
+            "word": "中方回应特朗普称5月中旬访华"
+          }
+        }
+      ]
+    },
+    "merged": [
+      {
+        "word": "晋江发情况说明",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 1
+        },
+        "heat_values": {
+          "weibo": 1140021
+        },
+        "trend_score": 1.2
+      },
+      {
+        "word": "iPhone4回收价暴涨80倍",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 2
+        },
+        "heat_values": {
+          "weibo": 822352
+        },
+        "trend_score": 1.08
+      },
+      {
+        "word": "张凌赫伊利低温鲜奶代言人",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 2
+        },
+        "heat_values": {
+          "weibo": 521020
+        },
+        "trend_score": 1.08
+      },
+      {
+        "word": "四赴雄安 对“未来之城”再部署",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 1
+        },
+        "heat_values": {},
+        "trend_score": 1.0
+      },
+      {
+        "word": "七彩云南万千气象",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 3
+        },
+        "heat_values": {
+          "weibo": 635109
+        },
+        "trend_score": 0.96
+      },
+      {
+        "word": "3天痛失3位院士",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 2
+        },
+        "heat_values": {},
+        "trend_score": 0.9
+      },
+      {
+        "word": "王俊凯 演唱会",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 4
+        },
+        "heat_values": {
+          "weibo": 397422
+        },
+        "trend_score": 0.84
+      },
+      {
+        "word": "中国第4个“双机场”城市来了",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 3
+        },
+        "heat_values": {},
+        "trend_score": 0.8
+      },
+      {
+        "word": "今日辟谣",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 5
+        },
+        "heat_values": {
+          "weibo": 182111
+        },
+        "trend_score": 0.72
+      },
+      {
+        "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 5
+        },
+        "heat_values": {
+          "weibo": 272900
+        },
+        "trend_score": 0.72
+      },
+      {
+        "word": "长护险谁能享受 享受多少",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 4
+        },
+        "heat_values": {},
+        "trend_score": 0.7
+      },
+      {
+        "word": "iPhone 4回收价暴涨80倍",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 5
+        },
+        "heat_values": {},
+        "trend_score": 0.6
+      },
+      {
+        "word": "我们一直把苹果放反了",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 6
+        },
+        "heat_values": {
+          "weibo": 226321
+        },
+        "trend_score": 0.6
+      },
+      {
+        "word": "中国公民近期避免前往日本",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 6
+        },
+        "heat_values": {},
+        "trend_score": 0.5
+      },
+      {
+        "word": "心疼清融",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 7
+        },
+        "heat_values": {
+          "weibo": 174914
+        },
+        "trend_score": 0.48
+      },
+      {
+        "word": "俄乌战场惊现持枪机器人",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 7
+        },
+        "heat_values": {},
+        "trend_score": 0.4
+      },
+      {
+        "word": "早期心血管病可能反映在脸上",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 8
+        },
+        "heat_values": {
+          "weibo": 173909
+        },
+        "trend_score": 0.36
+      },
+      {
+        "word": "伊朗称已击中或击落202架美以军机",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 8
+        },
+        "heat_values": {},
+        "trend_score": 0.3
+      },
+      {
+        "word": "正部级刘慧被开除党籍：匿名诬告他人",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 9
+        },
+        "heat_values": {},
+        "trend_score": 0.2
+      },
+      {
+        "word": "中方回应特朗普称5月中旬访华",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 10
+        },
+        "heat_values": {},
+        "trend_score": 0.1
+      }
+    ]
+  },
+  "candidates": []
+}

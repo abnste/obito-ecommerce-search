@@ -1,0 +1,443 @@
+{
+  "domain": "anime",
+  "collected_at_iso": "2026-03-26T10:47:00Z",
+  "requested_platforms": [
+    "taobao"
+  ],
+  "trend_snapshot": {
+    "collected_at_iso": "2026-03-26T10:47:00Z",
+    "sources": {
+      "weibo": [
+        {
+          "source": "weibo",
+          "rank": 1,
+          "word": "晋江发情况说明",
+          "heat": 1140957,
+          "raw": {
+            "icon_height": 24,
+            "note": "晋江发情况说明",
+            "small_icon_desc_color": "#ff3852",
+            "word_scheme": "#晋江发情况说明#",
+            "realpos": 1,
+            "num": 1140957,
+            "word": "晋江发情况说明",
+            "label_name": "新",
+            "small_icon_desc": "新",
+            "icon_width": 24,
+            "flag": 1,
+            "topic_flag": 1,
+            "emoticon": "",
+            "icon_desc": "新",
+            "icon": "https://simg.s.weibo.com/moter/flags/1_0.png",
+            "icon_desc_color": "#ff3852",
+            "rank": 0
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 2,
+          "word": "iPhone4回收价暴涨80倍",
+          "heat": 800647,
+          "raw": {
+            "note": "iPhone4回收价暴涨80倍",
+            "realpos": 2,
+            "word": "iPhone4回收价暴涨80倍",
+            "label_name": "",
+            "flag": 0,
+            "word_scheme": "#iPhone4回收价暴涨80倍#",
+            "emoticon": "",
+            "topic_flag": 1,
+            "num": 800647,
+            "rank": 1
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 3,
+          "word": "七彩云南万千气象",
+          "heat": 648505,
+          "raw": {
+            "topic_flag": 1,
+            "realpos": 3,
+            "word": "七彩云南万千气象",
+            "label_name": "",
+            "flag": 0,
+            "word_scheme": "#七彩云南万千气象#",
+            "emoticon": "",
+            "note": "七彩云南万千气象",
+            "num": 648505,
+            "rank": 2
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 4,
+          "word": "王俊凯 演唱会",
+          "heat": 315635,
+          "raw": {
+            "topic_flag": 0,
+            "realpos": 4,
+            "word": "王俊凯 演唱会",
+            "label_name": "",
+            "flag": 0,
+            "word_scheme": "王俊凯 演唱会",
+            "flag_desc": "演出",
+            "emoticon": "",
+            "note": "王俊凯 演唱会",
+            "num": 315635,
+            "rank": 3
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 5,
+          "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+          "heat": 238185,
+          "raw": {
+            "note": "伊朗伊斯兰革命卫队海军指挥官身亡",
+            "realpos": 5,
+            "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+            "label_name": "",
+            "flag": 0,
+            "word_scheme": "#伊朗伊斯兰革命卫队海军指挥官身亡#",
+            "emoticon": "",
+            "topic_flag": 1,
+            "num": 238185,
+            "rank": 4
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 6,
+          "word": "我们一直把苹果放反了",
+          "heat": 226426,
+          "raw": {
+            "note": "我们一直把苹果放反了",
+            "realpos": 6,
+            "word": "我们一直把苹果放反了",
+            "label_name": "",
+            "flag": 0,
+            "word_scheme": "我们一直把苹果放反了",
+            "emoticon": "",
+            "topic_flag": 0,
+            "num": 226426,
+            "rank": 5
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 7,
+          "word": "心疼清融",
+          "heat": 163010,
+          "raw": {
+            "icon_height": 24,
+            "note": "心疼清融",
+            "small_icon_desc_color": "#ff3852",
+            "word_scheme": "心疼清融",
+            "realpos": 7,
+            "num": 163010,
+            "word": "心疼清融",
+            "label_name": "新",
+            "small_icon_desc": "新",
+            "icon_width": 24,
+            "flag": 1,
+            "topic_flag": 0,
+            "emoticon": "",
+            "icon_desc": "新",
+            "icon": "https://simg.s.weibo.com/moter/flags/1_0.png",
+            "icon_desc_color": "#ff3852",
+            "rank": 6
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 8,
+          "word": "孟子义差点上到李昀锐车上",
+          "heat": 161499,
+          "raw": {
+            "topic_flag": 1,
+            "realpos": 8,
+            "word": "孟子义差点上到李昀锐车上",
+            "label_name": "",
+            "flag": 0,
+            "word_scheme": "#孟子义差点上到李昀锐车上#",
+            "flag_desc": "综艺",
+            "emoticon": "",
+            "note": "孟子义差点上到李昀锐车上",
+            "num": 161499,
+            "rank": 7
+          }
+        }
+      ],
+      "baidu": [
+        {
+          "source": "baidu",
+          "rank": 1,
+          "word": "四赴雄安 对“未来之城”再部署",
+          "heat": null,
+          "raw": {
+            "word": "四赴雄安 对“未来之城”再部署"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 2,
+          "word": "3天痛失3位院士",
+          "heat": null,
+          "raw": {
+            "word": "3天痛失3位院士"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 3,
+          "word": "中国第4个“双机场”城市来了",
+          "heat": null,
+          "raw": {
+            "word": "中国第4个“双机场”城市来了"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 4,
+          "word": "长护险谁能享受 享受多少",
+          "heat": null,
+          "raw": {
+            "word": "长护险谁能享受 享受多少"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 5,
+          "word": "iPhone 4回收价暴涨80倍",
+          "heat": null,
+          "raw": {
+            "word": "iPhone 4回收价暴涨80倍"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 6,
+          "word": "中国公民近期避免前往日本",
+          "heat": null,
+          "raw": {
+            "word": "中国公民近期避免前往日本"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 7,
+          "word": "俄乌战场惊现持枪机器人",
+          "heat": null,
+          "raw": {
+            "word": "俄乌战场惊现持枪机器人"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 8,
+          "word": "伊朗称已击中或击落202架美以军机",
+          "heat": null,
+          "raw": {
+            "word": "伊朗称已击中或击落202架美以军机"
+          }
+        }
+      ]
+    },
+    "merged": [
+      {
+        "word": "晋江发情况说明",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 1
+        },
+        "heat_values": {
+          "weibo": 1140957
+        },
+        "trend_score": 1.2
+      },
+      {
+        "word": "iPhone4回收价暴涨80倍",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 2
+        },
+        "heat_values": {
+          "weibo": 800647
+        },
+        "trend_score": 1.05
+      },
+      {
+        "word": "四赴雄安 对“未来之城”再部署",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 1
+        },
+        "heat_values": {},
+        "trend_score": 1.0
+      },
+      {
+        "word": "七彩云南万千气象",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 3
+        },
+        "heat_values": {
+          "weibo": 648505
+        },
+        "trend_score": 0.8999999999999999
+      },
+      {
+        "word": "3天痛失3位院士",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 2
+        },
+        "heat_values": {},
+        "trend_score": 0.875
+      },
+      {
+        "word": "中国第4个“双机场”城市来了",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 3
+        },
+        "heat_values": {},
+        "trend_score": 0.75
+      },
+      {
+        "word": "王俊凯 演唱会",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 4
+        },
+        "heat_values": {
+          "weibo": 315635
+        },
+        "trend_score": 0.75
+      },
+      {
+        "word": "长护险谁能享受 享受多少",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 4
+        },
+        "heat_values": {},
+        "trend_score": 0.625
+      },
+      {
+        "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 5
+        },
+        "heat_values": {
+          "weibo": 238185
+        },
+        "trend_score": 0.6
+      },
+      {
+        "word": "iPhone 4回收价暴涨80倍",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 5
+        },
+        "heat_values": {},
+        "trend_score": 0.5
+      },
+      {
+        "word": "我们一直把苹果放反了",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 6
+        },
+        "heat_values": {
+          "weibo": 226426
+        },
+        "trend_score": 0.44999999999999996
+      },
+      {
+        "word": "中国公民近期避免前往日本",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 6
+        },
+        "heat_values": {},
+        "trend_score": 0.375
+      },
+      {
+        "word": "心疼清融",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 7
+        },
+        "heat_values": {
+          "weibo": 163010
+        },
+        "trend_score": 0.3
+      },
+      {
+        "word": "俄乌战场惊现持枪机器人",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 7
+        },
+        "heat_values": {},
+        "trend_score": 0.25
+      },
+      {
+        "word": "孟子义差点上到李昀锐车上",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 8
+        },
+        "heat_values": {
+          "weibo": 161499
+        },
+        "trend_score": 0.15
+      },
+      {
+        "word": "伊朗称已击中或击落202架美以军机",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 8
+        },
+        "heat_values": {},
+        "trend_score": 0.125
+      }
+    ]
+  },
+  "candidates": []
+}

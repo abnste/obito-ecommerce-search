@@ -1,0 +1,704 @@
+{
+  "domain": "toys",
+  "collected_at_iso": "2026-03-26T10:45:53Z",
+  "requested_platforms": [
+    "taobao",
+    "xhs"
+  ],
+  "trend_snapshot": {
+    "collected_at_iso": "2026-03-26T10:45:53Z",
+    "sources": {
+      "weibo": [
+        {
+          "source": "weibo",
+          "rank": 1,
+          "word": "晋江发情况说明",
+          "heat": 1139970,
+          "raw": {
+            "label_name": "新",
+            "icon_desc": "新",
+            "emoticon": "",
+            "small_icon_desc_color": "#ff3852",
+            "flag": 1,
+            "topic_flag": 1,
+            "small_icon_desc": "新",
+            "word_scheme": "#晋江发情况说明#",
+            "note": "晋江发情况说明",
+            "icon_desc_color": "#ff3852",
+            "icon": "https://simg.s.weibo.com/moter/flags/1_0.png",
+            "icon_width": 24,
+            "icon_height": 24,
+            "realpos": 1,
+            "num": 1139970,
+            "word": "晋江发情况说明",
+            "rank": 0
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 2,
+          "word": "iPhone4回收价暴涨80倍",
+          "heat": 829957,
+          "raw": {
+            "emoticon": "",
+            "flag": 0,
+            "topic_flag": 1,
+            "word_scheme": "#iPhone4回收价暴涨80倍#",
+            "note": "iPhone4回收价暴涨80倍",
+            "word": "iPhone4回收价暴涨80倍",
+            "realpos": 2,
+            "num": 829957,
+            "label_name": "",
+            "rank": 1
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 3,
+          "word": "七彩云南万千气象",
+          "heat": 682395,
+          "raw": {
+            "emoticon": "",
+            "flag": 0,
+            "note": "七彩云南万千气象",
+            "word_scheme": "#七彩云南万千气象#",
+            "topic_flag": 1,
+            "word": "七彩云南万千气象",
+            "realpos": 3,
+            "num": 682395,
+            "label_name": "",
+            "rank": 2
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 4,
+          "word": "王俊凯 演唱会",
+          "heat": 432241,
+          "raw": {
+            "emoticon": "",
+            "flag": 0,
+            "note": "王俊凯 演唱会",
+            "label_name": "",
+            "topic_flag": 0,
+            "word_scheme": "王俊凯 演唱会",
+            "word": "王俊凯 演唱会",
+            "realpos": 4,
+            "num": 432241,
+            "flag_desc": "演出",
+            "rank": 3
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 5,
+          "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+          "heat": 233671,
+          "raw": {
+            "emoticon": "",
+            "flag": 0,
+            "topic_flag": 1,
+            "word_scheme": "#伊朗伊斯兰革命卫队海军指挥官身亡#",
+            "note": "伊朗伊斯兰革命卫队海军指挥官身亡",
+            "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+            "realpos": 5,
+            "num": 233671,
+            "label_name": "",
+            "rank": 4
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 6,
+          "word": "我们一直把苹果放反了",
+          "heat": 221376,
+          "raw": {
+            "emoticon": "",
+            "flag": 0,
+            "topic_flag": 0,
+            "word_scheme": "我们一直把苹果放反了",
+            "note": "我们一直把苹果放反了",
+            "word": "我们一直把苹果放反了",
+            "realpos": 6,
+            "num": 221376,
+            "label_name": "",
+            "rank": 5
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 7,
+          "word": "心疼清融",
+          "heat": 173299,
+          "raw": {
+            "label_name": "新",
+            "icon_desc": "新",
+            "emoticon": "",
+            "small_icon_desc_color": "#ff3852",
+            "flag": 1,
+            "topic_flag": 0,
+            "small_icon_desc": "新",
+            "word_scheme": "心疼清融",
+            "note": "心疼清融",
+            "icon_desc_color": "#ff3852",
+            "icon": "https://simg.s.weibo.com/moter/flags/1_0.png",
+            "icon_width": 24,
+            "icon_height": 24,
+            "realpos": 7,
+            "num": 173299,
+            "word": "心疼清融",
+            "rank": 6
+          }
+        },
+        {
+          "source": "weibo",
+          "rank": 8,
+          "word": "孟子义差点上到李昀锐车上",
+          "heat": 171204,
+          "raw": {
+            "emoticon": "",
+            "flag": 0,
+            "note": "孟子义差点上到李昀锐车上",
+            "label_name": "",
+            "topic_flag": 1,
+            "word_scheme": "#孟子义差点上到李昀锐车上#",
+            "word": "孟子义差点上到李昀锐车上",
+            "realpos": 8,
+            "num": 171204,
+            "flag_desc": "综艺",
+            "rank": 7
+          }
+        }
+      ],
+      "baidu": [
+        {
+          "source": "baidu",
+          "rank": 1,
+          "word": "四赴雄安 对“未来之城”再部署",
+          "heat": null,
+          "raw": {
+            "word": "四赴雄安 对“未来之城”再部署"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 2,
+          "word": "3天痛失3位院士",
+          "heat": null,
+          "raw": {
+            "word": "3天痛失3位院士"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 3,
+          "word": "中国第4个“双机场”城市来了",
+          "heat": null,
+          "raw": {
+            "word": "中国第4个“双机场”城市来了"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 4,
+          "word": "长护险谁能享受 享受多少",
+          "heat": null,
+          "raw": {
+            "word": "长护险谁能享受 享受多少"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 5,
+          "word": "iPhone 4回收价暴涨80倍",
+          "heat": null,
+          "raw": {
+            "word": "iPhone 4回收价暴涨80倍"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 6,
+          "word": "中国公民近期避免前往日本",
+          "heat": null,
+          "raw": {
+            "word": "中国公民近期避免前往日本"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 7,
+          "word": "俄乌战场惊现持枪机器人",
+          "heat": null,
+          "raw": {
+            "word": "俄乌战场惊现持枪机器人"
+          }
+        },
+        {
+          "source": "baidu",
+          "rank": 8,
+          "word": "伊朗称已击中或击落202架美以军机",
+          "heat": null,
+          "raw": {
+            "word": "伊朗称已击中或击落202架美以军机"
+          }
+        }
+      ]
+    },
+    "merged": [
+      {
+        "word": "晋江发情况说明",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 1
+        },
+        "heat_values": {
+          "weibo": 1139970
+        },
+        "trend_score": 1.2
+      },
+      {
+        "word": "iPhone4回收价暴涨80倍",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 2
+        },
+        "heat_values": {
+          "weibo": 829957
+        },
+        "trend_score": 1.05
+      },
+      {
+        "word": "四赴雄安 对“未来之城”再部署",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 1
+        },
+        "heat_values": {},
+        "trend_score": 1.0
+      },
+      {
+        "word": "七彩云南万千气象",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 3
+        },
+        "heat_values": {
+          "weibo": 682395
+        },
+        "trend_score": 0.8999999999999999
+      },
+      {
+        "word": "3天痛失3位院士",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 2
+        },
+        "heat_values": {},
+        "trend_score": 0.875
+      },
+      {
+        "word": "中国第4个“双机场”城市来了",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 3
+        },
+        "heat_values": {},
+        "trend_score": 0.75
+      },
+      {
+        "word": "王俊凯 演唱会",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 4
+        },
+        "heat_values": {
+          "weibo": 432241
+        },
+        "trend_score": 0.75
+      },
+      {
+        "word": "长护险谁能享受 享受多少",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 4
+        },
+        "heat_values": {},
+        "trend_score": 0.625
+      },
+      {
+        "word": "伊朗伊斯兰革命卫队海军指挥官身亡",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 5
+        },
+        "heat_values": {
+          "weibo": 233671
+        },
+        "trend_score": 0.6
+      },
+      {
+        "word": "iPhone 4回收价暴涨80倍",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 5
+        },
+        "heat_values": {},
+        "trend_score": 0.5
+      },
+      {
+        "word": "我们一直把苹果放反了",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 6
+        },
+        "heat_values": {
+          "weibo": 221376
+        },
+        "trend_score": 0.44999999999999996
+      },
+      {
+        "word": "中国公民近期避免前往日本",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 6
+        },
+        "heat_values": {},
+        "trend_score": 0.375
+      },
+      {
+        "word": "心疼清融",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 7
+        },
+        "heat_values": {
+          "weibo": 173299
+        },
+        "trend_score": 0.3
+      },
+      {
+        "word": "俄乌战场惊现持枪机器人",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 7
+        },
+        "heat_values": {},
+        "trend_score": 0.25
+      },
+      {
+        "word": "孟子义差点上到李昀锐车上",
+        "sources": [
+          "weibo"
+        ],
+        "source_ranks": {
+          "weibo": 8
+        },
+        "heat_values": {
+          "weibo": 171204
+        },
+        "trend_score": 0.15
+      },
+      {
+        "word": "伊朗称已击中或击落202架美以军机",
+        "sources": [
+          "baidu"
+        ],
+        "source_ranks": {
+          "baidu": 8
+        },
+        "heat_values": {},
+        "trend_score": 0.125
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "label": "手办",
+      "query": "手办",
+      "trend_word": "手办",
+      "trend_score": 0.0,
+      "source_ranks": {},
+      "ecommerce_total": 582,
+      "toy_match_count": 2,
+      "score": 8.768,
+      "sample_items": [
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "731252348482",
+          "title": "Mechanical Party Chaos Butterfly Series Blind Box Handmade Metal Trendy Figure Cyberpunk Ornament Holiday Gift",
+          "price": "110.88",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "言奇万物",
+          "url": "https://item.taobao.com/item.htm?id=731252348482",
+          "image": "https://img.alicdn.com/imgextra/i3/6000000005304/O1CN01kgualN1p3HoTmcgZJ_!!6000000005304-0-tao_i18n.jpg",
+          "source": "database"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "619380080602",
+          "title": "正版DC麦克法兰正义联盟蝙蝠侠小丑超人狂笑蝙蝠可动人偶模型手办",
+          "price": "100.01",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "迪派贸易Toys",
+          "url": "https://item.taobao.com/item.htm?id=619380080602",
+          "image": "https://img.alicdn.com/bao/uploaded/i4/2973877072/O1CN01OPRt5A22721D7wmkX_!!2973877072.jpg",
+          "source": "database"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "974694576745",
+          "title": "泡泡玛特展示盒拉布布盲盒收纳架透明labubu摆件积木手办柜亚克力",
+          "price": "48.14",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "鸿创展示包装企业店",
+          "url": "https://item.taobao.com/item.htm?id=974694576745",
+          "image": "https://img.alicdn.com/bao/uploaded/i3/2928981501/O1CN01z7ZZA41MxVaDmOulZ_!!2928981501.jpg",
+          "source": "database"
+        }
+      ]
+    },
+    {
+      "label": "盲盒",
+      "query": "盲盒",
+      "trend_word": "盲盒",
+      "trend_score": 0.0,
+      "source_ranks": {},
+      "ecommerce_total": 1131,
+      "toy_match_count": 1,
+      "score": 8.232,
+      "sample_items": [
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "731252348482",
+          "title": "Mechanical Party Chaos Butterfly Series Blind Box Handmade Metal Trendy Figure Cyberpunk Ornament Holiday Gift",
+          "price": "110.88",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "言奇万物",
+          "url": "https://item.taobao.com/item.htm?id=731252348482",
+          "image": "https://img.alicdn.com/imgextra/i3/6000000005304/O1CN01kgualN1p3HoTmcgZJ_!!6000000005304-0-tao_i18n.jpg",
+          "source": "database"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "974694576745",
+          "title": "泡泡玛特展示盒拉布布盲盒收纳架透明labubu摆件积木手办柜亚克力",
+          "price": "48.14",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "鸿创展示包装企业店",
+          "url": "https://item.taobao.com/item.htm?id=974694576745",
+          "image": "https://img.alicdn.com/bao/uploaded/i3/2928981501/O1CN01z7ZZA41MxVaDmOulZ_!!2928981501.jpg",
+          "source": "database"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "1004939447788",
+          "title": "Natural Bean Pod Blind Box, Naturally Cute and Fun, Complete Set of Materials for Handmade DIY Pendants, Gift for Friends and Besties",
+          "price": "16.2",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "青禾润语手作文创",
+          "url": "https://item.taobao.com/item.htm?id=1004939447788",
+          "image": "https://img.alicdn.com/imgextra/i1/6000000005696/O1CN01JTwcND1rwp7Hwiiou_!!6000000005696-0-tao_i18n.jpg",
+          "source": "database"
+        }
+      ]
+    },
+    {
+      "label": "毛绒玩具",
+      "query": "毛绒玩具",
+      "trend_word": "毛绒玩具",
+      "trend_score": 0.0,
+      "source_ranks": {},
+      "ecommerce_total": 298,
+      "toy_match_count": 0,
+      "score": 5.7,
+      "sample_items": [
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "780503781721",
+          "title": "Tom and Jerry Plush Toys Cute Stuffed Animals Tom Cat Funny Keychain Animal Pendant Doll Gift",
+          "price": "11.24",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "大唛品牌玩具店",
+          "url": "https://item.taobao.com/item.htm?id=780503781721",
+          "image": "https://img.alicdn.com/bao/uploaded/i1/229501572/O1CN01pM7FNl1NU1gyDBf1k_!!229501572.jpg",
+          "source": "database"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "992527310480",
+          "title": "Original Bean Bag Comfort Doll Little Fox Squishy Plush Toy Healing Cute Little Sheep Doll Birthday Gift",
+          "price": "20.48",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "Mr bear熊先生家",
+          "url": "https://item.taobao.com/item.htm?id=992527310480",
+          "image": "https://img.alicdn.com/bao/uploaded/i4/360654635/O1CN01eSrBHK1k6ss84vzOB_!!360654635.jpg",
+          "source": "database"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "543533233416",
+          "title": "Peppa Pig Mr. Dinosaur Plush Toy Large George Doll Girl's Little Teddy Bear Birthday Gift",
+          "price": "21.56",
+          "original_price": "",
+          "sales": "0",
+          "shop_name": "小猪佩奇旗舰店",
+          "url": "https://item.taobao.com/item.htm?id=543533233416",
+          "image": "https://img.alicdn.com/bao/uploaded/i4/2763519892/O1CN013U1k6j2Mwaz6nzSzk_!!4611686018427385748-0-item_pic.jpg",
+          "source": "database"
+        }
+      ]
+    },
+    {
+      "label": "iPhone4回收价暴涨80倍",
+      "query": "iPhone4回收价暴涨80倍 周边",
+      "trend_word": "iPhone4回收价暴涨80倍",
+      "trend_score": 1.05,
+      "source_ranks": {
+        "weibo": 2
+      },
+      "ecommerce_total": 6,
+      "toy_match_count": 0,
+      "score": 4.046,
+      "sample_items": [
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "999066305200",
+          "title": "The Beixu Mobile Phone Model Is Suitable for Huawei Mate80/Rs/Pro/Max Mobile Phone Simulation Models and Can Turn on the Screen",
+          "price": "20.11",
+          "original_price": "20.11",
+          "sales": "0",
+          "shop_name": "虞美人数码科技",
+          "url": "https://item.taobao.com/item.htm?id=999066305200",
+          "image": "https://img.alicdn.com/imgextra/i3/75098050/O1CN018fqeJa29KxRKlKKZE_!!75098050.jpg",
+          "source": "api"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "698997052377",
+          "title": "High-Price Retouching Apple Domestically Produced Waste Mobile Phone  Mobile Phone Water Does Not Turn on When Turned On, Unbreakable and Broken Mobile Phone Flat",
+          "price": "10.16",
+          "original_price": "10.16",
+          "sales": "0",
+          "shop_name": "钰月心通讯",
+          "url": "https://item.taobao.com/item.htm?id=698997052377",
+          "image": "https://img.alicdn.com/imgextra/i3/6000000001743/O1CN01rMbvF31OkLPkqQOB1_!!6000000001743-0-tao_i18n.jpg",
+          "source": "api"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "979077247640",
+          "title": "Apple 4S Classic Smooth Ios 6.1.3 System Student Old System iPhone 4S Mobile Phone Fruit 5 Game Console 64g",
+          "price": "113.22",
+          "original_price": "123.61",
+          "sales": "0",
+          "shop_name": "大马数码科技",
+          "url": "https://item.taobao.com/item.htm?id=979077247640",
+          "image": "https://img.alicdn.com/imgextra/i4/6000000001848/O1CN013pqqFA1PWR1voYkAZ_!!6000000001848-0-tao_i18n.jpg",
+          "source": "api"
+        }
+      ]
+    },
+    {
+      "label": "七彩云南万千气象",
+      "query": "七彩云南万千气象 周边",
+      "trend_word": "七彩云南万千气象",
+      "trend_score": 0.9,
+      "source_ranks": {
+        "weibo": 3
+      },
+      "ecommerce_total": 6,
+      "toy_match_count": 0,
+      "score": 3.746,
+      "sample_items": [
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "1025804689603",
+          "title": "【Goodies from Yuewen】Dao Gu Wei Xian: Divine Fire to Clear Confusion - Special Edition Sensor Book Stand with Fox Tail Pen by Li Huowang",
+          "price": "184.15",
+          "original_price": "184.15",
+          "sales": "0",
+          "shop_name": "阅文好物旗舰店",
+          "url": "https://item.taobao.com/item.htm?id=1025804689603",
+          "image": "https://img.alicdn.com/imgextra/i3/2211896771088/O1CN01eA4YVK1JuM2oVlVzf_!!4611686018427380240-2-item_pic.png",
+          "source": "api"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "992418759129",
+          "title": "Remaining Stock | Official Merchandise from \"From 0m High Altitude Descent\" - Cavok Flight Log - Muling Animation",
+          "price": "92.55",
+          "original_price": "92.55",
+          "sales": "0",
+          "shop_name": "木灵动漫",
+          "url": "https://item.taobao.com/item.htm?id=992418759129",
+          "image": "https://img.alicdn.com/imgextra/i3/6000000002903/O1CN012Hokrb1XJctVoPXJw_!!6000000002903-0-tao_i18n.jpg",
+          "source": "api"
+        },
+        {
+          "platform": "taobao",
+          "requested_platform": "taobao",
+          "product_id": "1007947033766",
+          "title": "In-Stock Genuine Liu Yu Physical Ep \"Listening to the Rain\" Badge, Poster, Photo Card, Raindrop Figurine, Ripple Incense Box",
+          "price": "181.75",
+          "original_price": "181.75",
+          "sales": "0",
+          "shop_name": "辉祥文娱",
+          "url": "https://item.taobao.com/item.htm?id=1007947033766",
+          "image": "https://img.alicdn.com/imgextra/i4/2201443850685/O1CN01mcit5B1GvmQ3aNVdN_!!2201443850685.png",
+          "source": "api"
+        }
+      ]
+    }
+  ]
+}

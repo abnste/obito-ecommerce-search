@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "monitor_key": "workspace-smoke-obito",
+  "keyword": "会叫会走小猫",
+  "requested_platforms": [
+    "taobao"
+  ],
+  "page": 1,
+  "page_size": 3,
+  "top_n": 3,
+  "collected_at_epoch": 1774519898.9087481,
+  "collected_at_iso": "2026-03-26T10:11:38Z",
+  "search_meta": {
+    "total": null,
+    "has_more": null,
+    "search_time_ms": null,
+    "platform_summaries": {
+      "taobao": {
+        "total": 3,
+        "page": 1,
+        "page_size": 3,
+        "has_more": true,
+        "search_time_ms": 5534.124374389648
+      }
+    }
+  },
+  "items": [
+    {
+      "uid": "taobao:914234083073",
+      "rank": 1,
+      "platform": "taobao",
+      "requested_platform": "taobao",
+      "product_id": "914234083073",
+      "title": "Simulated Cat Toy Doll, Plush Electric Pet That Can Walk, Bark and Sing, Birthday Gift for Kidsren and Girls",
+      "price": 68.53,
+      "price_raw": "68.53",
+      "original_price": 100.57,
+      "original_price_raw": "100.57",
+      "sales": "0",
+      "shop_name": "帕龙母婴旗舰店",
+      "url": "https://item.taobao.com/item.htm?id=914234083073",
+      "source": "api"
+    },
+    {
+      "uid": "taobao:623881119150",
+      "rank": 2,
+      "platform": "taobao",
+      "requested_platform": "taobao",
+      "product_id": "623881119150",
+      "title": "Komet Lick-Lick Cat Komet Smart Toy for Children, Simulated Cat That Meows and Moves, Electric Kitten",
+      "price": 297.83,
+      "price_raw": "297.83",
+      "original_price": 339.19,
+      "original_price_raw": "339.19",
+      "sales": "0",
+      "shop_name": "科迈特旗舰店",
+      "url": "https://item.taobao.com/item.htm?id=623881119150",
+      "source": "api"
+    },
+    {
+      "uid": "taobao:860052158704",
+      "rank": 3,
+      "platform": "taobao",
+      "requested_platform": "taobao",
+      "product_id": "860052158704",
+      "title": "USB Rechargeable Children's Toy Cat That Walks, Meows, Electric Simulation Plush Toy That Moves Its Head, Sticks Out Its Tongue, Learns to Talk, and Licks Like a Cat",
+      "price": 78.98,
+      "price_raw": "78.98",
+      "original_price": 101.58,
+      "original_price_raw": "101.58",
+      "sales": "0",
+      "shop_name": "誉之诚玩具直营店",
+      "url": "https://item.taobao.com/item.htm?id=860052158704",
+      "source": "api"
+    }
+  ]
+}
